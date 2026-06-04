@@ -1,0 +1,38 @@
+body{
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.251);
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Courier New', Courier, monospace;
+    box-sizing: border-box;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    max-width: 700px;
+    padding: 30px;
+    width: 100%;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+    border-radius: 15px;
+    background-color: grey;
+    color: white;
+    box-sizing: border-box;
+}
+
+#getJoke{
+    cursor: pointer;
+    padding: 6px 10px 6px 10px;
+    border-radius: 8px;
+    border: none;
+    font-size: medium;
+    
+}
+
+h1{
+    color: yellow;
+}
